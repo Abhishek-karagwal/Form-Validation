@@ -1,0 +1,41 @@
+body{
+    background: #0f1b3d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.input-group{
+    margin-bottom: 15px;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+}
+
+span{
+    color: red;
+    font-size: 12px;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    background: #1e2a47;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
